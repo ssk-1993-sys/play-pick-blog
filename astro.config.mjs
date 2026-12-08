@@ -5,5 +5,5 @@ import { defineConfig } from 'astro/config';
 // - Build output directory: dist
 // - Framework preset: Astro
 export default defineConfig({
-  site: 'https://example.pages.dev',
+  site: 'https://play-pick-blog.pages.dev',
 });
