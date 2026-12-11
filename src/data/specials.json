@@ -1,59 +1,41 @@
 {
-  "fetched_at": "2026-12-10T01:41:25.095Z",
+  "fetched_at": "2026-12-11T01:38:27.272Z",
   "items": [
     {
-      "id": 1091500,
-      "name": "サイバーパンク2077",
-      "original_price": 8778,
-      "final_price": 2633,
-      "discount_percent": 70,
-      "discount_expiration": "2026-12-11T01:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1091500/"
-    },
-    {
-      "id": 3240220,
-      "name": "グランド・セフト・オートV エンハンスト",
-      "original_price": 4380,
-      "final_price": 2190,
-      "discount_percent": 50,
+      "id": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "original_price": 9790,
+      "final_price": 6853,
+      "discount_percent": 30,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3240220/"
+      "url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "id": 3734220,
-      "name": "ガンズ・オブ・エスカトン",
-      "original_price": 4950,
-      "final_price": 4455,
-      "discount_percent": 10,
-      "discount_expiration": "2026-12-21T18:00:36.000Z",
-      "url": "https://store.steampowered.com/app/3734220/"
+      "id": 361420,
+      "name": "ASTRONEER",
+      "original_price": 3500,
+      "final_price": 350,
+      "discount_percent": 90,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "id": 2138330,
-      "name": "サイバーパンク2077：仮初めの自由",
-      "original_price": 4309,
-      "final_price": 2585,
-      "discount_percent": 40,
-      "discount_expiration": "2026-12-11T01:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2138330/"
+      "id": 3797790,
+      "name": "アビスの宝石職人",
+      "original_price": 2550,
+      "final_price": 2244,
+      "discount_percent": 12,
+      "discount_expiration": "2026-12-23T18:00:53.000Z",
+      "url": "https://store.steampowered.com/app/3797790/"
     },
     {
-      "id": 5279840,
-      "name": "SCRAPSCRAP",
+      "id": 4738100,
+      "name": "10 Million Pixels",
       "original_price": 1150,
-      "final_price": 920,
-      "discount_percent": 20,
-      "discount_expiration": "2026-12-15T18:00:21.000Z",
-      "url": "https://store.steampowered.com/app/5279840/"
-    },
-    {
-      "id": 251570,
-      "name": "7 Days to Die",
-      "original_price": 4900,
-      "final_price": 2695,
-      "discount_percent": 45,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/251570/"
+      "final_price": 862,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-24T18:00:37.000Z",
+      "url": "https://store.steampowered.com/app/4738100/"
     },
     {
       "id": 129576,
@@ -65,31 +47,49 @@
       "url": "https://store.steampowered.com/app/129576/"
     },
     {
-      "id": 275850,
-      "name": "No Man's Sky",
+      "id": 261550,
+      "name": "Mount & Blade II: Bannerlord",
       "original_price": 6500,
       "final_price": 2600,
       "discount_percent": 60,
-      "discount_expiration": "2026-12-16T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/275850/"
+      "discount_expiration": "2026-12-17T17:00:00.000Z",
+      "url": "https://store.steampowered.com/app/261550/"
     },
     {
-      "id": 5152560,
-      "name": "Quadrillion Carrots",
-      "original_price": 845,
-      "final_price": 718,
-      "discount_percent": 15,
-      "discount_expiration": "2026-12-17T18:00:21.000Z",
-      "url": "https://store.steampowered.com/app/5152560/"
-    },
-    {
-      "id": 2638890,
-      "name": "鬼武者 Way of the Sword",
-      "original_price": 8990,
-      "final_price": 7192,
-      "discount_percent": 20,
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2638890/"
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "id": 3240220,
+      "name": "グランド・セフト・オートV エンハンスト",
+      "original_price": 4380,
+      "final_price": 2190,
+      "discount_percent": 50,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "id": 5279840,
+      "name": "SCRAPSCRAP",
+      "original_price": 1150,
+      "final_price": 920,
+      "discount_percent": 20,
+      "discount_expiration": "2026-12-15T18:00:21.000Z",
+      "url": "https://store.steampowered.com/app/5279840/"
+    },
+    {
+      "id": 3734220,
+      "name": "ガンズ・オブ・エスカトン",
+      "original_price": 4950,
+      "final_price": 4455,
+      "discount_percent": 10,
+      "discount_expiration": "2026-12-21T18:00:36.000Z",
+      "url": "https://store.steampowered.com/app/3734220/"
     }
   ]
 }
