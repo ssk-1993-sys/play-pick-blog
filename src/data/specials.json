@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T01:38:27.272Z",
+  "fetched_at": "2026-12-12T01:35:58.346Z",
   "items": [
     {
       "id": 2288340,
@@ -20,13 +20,13 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "id": 3797790,
-      "name": "アビスの宝石職人",
-      "original_price": 2550,
-      "final_price": 2244,
-      "discount_percent": 12,
-      "discount_expiration": "2026-12-23T18:00:53.000Z",
-      "url": "https://store.steampowered.com/app/3797790/"
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
     },
     {
       "id": 4738100,
@@ -36,33 +36,6 @@
       "discount_percent": 25,
       "discount_expiration": "2026-12-24T18:00:37.000Z",
       "url": "https://store.steampowered.com/app/4738100/"
-    },
-    {
-      "id": 129576,
-      "name": "Dying Light 2: Reloaded Edition",
-      "original_price": 8090,
-      "final_price": 809,
-      "discount_percent": 90,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/129576/"
-    },
-    {
-      "id": 261550,
-      "name": "Mount & Blade II: Bannerlord",
-      "original_price": 6500,
-      "final_price": 2600,
-      "discount_percent": 60,
-      "discount_expiration": "2026-12-17T17:00:00.000Z",
-      "url": "https://store.steampowered.com/app/261550/"
-    },
-    {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
     },
     {
       "id": 3240220,
@@ -83,13 +56,40 @@
       "url": "https://store.steampowered.com/app/5279840/"
     },
     {
-      "id": 3734220,
-      "name": "ガンズ・オブ・エスカトン",
-      "original_price": 4950,
-      "final_price": 4455,
+      "id": 4424120,
+      "name": "不意にギャル妖狐に囲われた件",
+      "original_price": 2000,
+      "final_price": 1800,
       "discount_percent": 10,
-      "discount_expiration": "2026-12-21T18:00:36.000Z",
-      "url": "https://store.steampowered.com/app/3734220/"
+      "discount_expiration": "2026-12-24T18:00:34.000Z",
+      "url": "https://store.steampowered.com/app/4424120/"
+    },
+    {
+      "id": 3768760,
+      "name": "007 ファーストライト",
+      "original_price": 9910,
+      "final_price": 4955,
+      "discount_percent": 50,
+      "discount_expiration": "2026-12-16T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3768760/"
+    },
+    {
+      "id": 1478500,
+      "name": "Big Walk",
+      "original_price": 2300,
+      "final_price": 1725,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1478500/"
+    },
+    {
+      "id": 3797790,
+      "name": "アビスの宝石職人",
+      "original_price": 2550,
+      "final_price": 2244,
+      "discount_percent": 12,
+      "discount_expiration": "2026-12-23T18:00:53.000Z",
+      "url": "https://store.steampowered.com/app/3797790/"
     }
   ]
 }
