@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T01:35:58.346Z",
+  "fetched_at": "2026-12-13T01:45:13.120Z",
   "items": [
     {
       "id": 2288340,
@@ -20,22 +20,13 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
-      "id": 4738100,
-      "name": "10 Million Pixels",
+      "id": 5279840,
+      "name": "SCRAPSCRAP",
       "original_price": 1150,
-      "final_price": 862,
-      "discount_percent": 25,
-      "discount_expiration": "2026-12-24T18:00:37.000Z",
-      "url": "https://store.steampowered.com/app/4738100/"
+      "final_price": 920,
+      "discount_percent": 20,
+      "discount_expiration": "2026-12-15T18:00:21.000Z",
+      "url": "https://store.steampowered.com/app/5279840/"
     },
     {
       "id": 3240220,
@@ -47,22 +38,40 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": 5279840,
-      "name": "SCRAPSCRAP",
+      "id": 4738100,
+      "name": "10 Million Pixels",
       "original_price": 1150,
-      "final_price": 920,
-      "discount_percent": 20,
-      "discount_expiration": "2026-12-15T18:00:21.000Z",
-      "url": "https://store.steampowered.com/app/5279840/"
+      "final_price": 862,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-24T18:00:37.000Z",
+      "url": "https://store.steampowered.com/app/4738100/"
     },
     {
-      "id": 4424120,
-      "name": "不意にギャル妖狐に囲われた件",
-      "original_price": 2000,
-      "final_price": 1800,
-      "discount_percent": 10,
-      "discount_expiration": "2026-12-24T18:00:34.000Z",
-      "url": "https://store.steampowered.com/app/4424120/"
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "id": 2870790,
+      "name": "Dumpster Gang",
+      "original_price": 1250,
+      "final_price": 1062,
+      "discount_percent": 15,
+      "discount_expiration": "2026-12-17T18:00:36.000Z",
+      "url": "https://store.steampowered.com/app/2870790/"
+    },
+    {
+      "id": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "original_price": 2300,
+      "final_price": 1725,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-14T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1030300/"
     },
     {
       "id": 3768760,
@@ -74,22 +83,13 @@
       "url": "https://store.steampowered.com/app/3768760/"
     },
     {
-      "id": 1478500,
-      "name": "Big Walk",
-      "original_price": 2300,
-      "final_price": 1725,
-      "discount_percent": 25,
+      "id": 251570,
+      "name": "7 Days to Die",
+      "original_price": 4900,
+      "final_price": 2695,
+      "discount_percent": 45,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1478500/"
-    },
-    {
-      "id": 3797790,
-      "name": "アビスの宝石職人",
-      "original_price": 2550,
-      "final_price": 2244,
-      "discount_percent": 12,
-      "discount_expiration": "2026-12-23T18:00:53.000Z",
-      "url": "https://store.steampowered.com/app/3797790/"
+      "url": "https://store.steampowered.com/app/251570/"
     }
   ]
 }
