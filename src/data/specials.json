@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T01:45:13.120Z",
+  "fetched_at": "2026-12-14T01:41:59.314Z",
   "items": [
     {
       "id": 2288340,
@@ -20,13 +20,13 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "id": 5279840,
-      "name": "SCRAPSCRAP",
-      "original_price": 1150,
-      "final_price": 920,
-      "discount_percent": 20,
-      "discount_expiration": "2026-12-15T18:00:21.000Z",
-      "url": "https://store.steampowered.com/app/5279840/"
+      "id": 1372280,
+      "name": "MELTY BLOOD: TYPE LUMINA",
+      "original_price": 7480,
+      "final_price": 748,
+      "discount_percent": 90,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1372280/"
     },
     {
       "id": 3240220,
@@ -38,6 +38,15 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
       "id": 4738100,
       "name": "10 Million Pixels",
       "original_price": 1150,
@@ -47,13 +56,13 @@
       "url": "https://store.steampowered.com/app/4738100/"
     },
     {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
+      "id": 5279840,
+      "name": "SCRAPSCRAP",
+      "original_price": 1150,
+      "final_price": 920,
+      "discount_percent": 20,
+      "discount_expiration": "2026-12-15T18:00:21.000Z",
+      "url": "https://store.steampowered.com/app/5279840/"
     },
     {
       "id": 2870790,
@@ -65,31 +74,22 @@
       "url": "https://store.steampowered.com/app/2870790/"
     },
     {
-      "id": 1030300,
-      "name": "Hollow Knight: Silksong",
+      "id": 1478500,
+      "name": "Big Walk",
       "original_price": 2300,
       "final_price": 1725,
       "discount_percent": 25,
-      "discount_expiration": "2026-12-14T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1030300/"
-    },
-    {
-      "id": 3768760,
-      "name": "007 ファーストライト",
-      "original_price": 9910,
-      "final_price": 4955,
-      "discount_percent": 50,
-      "discount_expiration": "2026-12-16T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3768760/"
-    },
-    {
-      "id": 251570,
-      "name": "7 Days to Die",
-      "original_price": 4900,
-      "final_price": 2695,
-      "discount_percent": 45,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/251570/"
+      "url": "https://store.steampowered.com/app/1478500/"
+    },
+    {
+      "id": 1623730,
+      "name": "Palworld / パルワールド",
+      "original_price": 3400,
+      "final_price": 2380,
+      "discount_percent": 30,
+      "discount_expiration": "2026-12-17T17:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1623730/"
     }
   ]
 }
