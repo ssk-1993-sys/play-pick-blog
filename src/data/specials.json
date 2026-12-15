@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-14T01:41:59.314Z",
+  "fetched_at": "2026-12-15T01:39:12.066Z",
   "items": [
-    {
-      "id": 2288340,
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "original_price": 9790,
-      "final_price": 6853,
-      "discount_percent": 30,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2288340/"
-    },
     {
       "id": 361420,
       "name": "ASTRONEER",
@@ -20,6 +11,15 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
+      "id": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "original_price": 9790,
+      "final_price": 6853,
+      "discount_percent": 30,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/2288340/"
+    },
+    {
       "id": 1372280,
       "name": "MELTY BLOOD: TYPE LUMINA",
       "original_price": 7480,
@@ -27,6 +27,15 @@
       "discount_percent": 90,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/1372280/"
+    },
+    {
+      "id": 1623730,
+      "name": "Palworld / パルワールド",
+      "original_price": 3400,
+      "final_price": 2380,
+      "discount_percent": 30,
+      "discount_expiration": "2026-12-17T17:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1623730/"
     },
     {
       "id": 3240220,
@@ -47,15 +56,6 @@
       "url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "id": 4738100,
-      "name": "10 Million Pixels",
-      "original_price": 1150,
-      "final_price": 862,
-      "discount_percent": 25,
-      "discount_expiration": "2026-12-24T18:00:37.000Z",
-      "url": "https://store.steampowered.com/app/4738100/"
-    },
-    {
       "id": 5279840,
       "name": "SCRAPSCRAP",
       "original_price": 1150,
@@ -63,15 +63,6 @@
       "discount_percent": 20,
       "discount_expiration": "2026-12-15T18:00:21.000Z",
       "url": "https://store.steampowered.com/app/5279840/"
-    },
-    {
-      "id": 2870790,
-      "name": "Dumpster Gang",
-      "original_price": 1250,
-      "final_price": 1062,
-      "discount_percent": 15,
-      "discount_expiration": "2026-12-17T18:00:36.000Z",
-      "url": "https://store.steampowered.com/app/2870790/"
     },
     {
       "id": 1478500,
@@ -83,13 +74,22 @@
       "url": "https://store.steampowered.com/app/1478500/"
     },
     {
-      "id": 1623730,
-      "name": "Palworld / パルワールド",
-      "original_price": 3400,
-      "final_price": 2380,
-      "discount_percent": 30,
-      "discount_expiration": "2026-12-17T17:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1623730/"
+      "id": 4738100,
+      "name": "10 Million Pixels",
+      "original_price": 1150,
+      "final_price": 862,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-24T18:00:37.000Z",
+      "url": "https://store.steampowered.com/app/4738100/"
+    },
+    {
+      "id": 4348910,
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "original_price": 1999,
+      "final_price": 1799,
+      "discount_percent": 10,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/4348910/"
     }
   ]
 }
