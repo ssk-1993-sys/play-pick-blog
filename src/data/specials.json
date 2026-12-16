@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-15T01:39:12.066Z",
+  "fetched_at": "2026-12-16T01:15:55.747Z",
   "items": [
-    {
-      "id": 361420,
-      "name": "ASTRONEER",
-      "original_price": 3500,
-      "final_price": 350,
-      "discount_percent": 90,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/361420/"
-    },
     {
       "id": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
@@ -20,13 +11,13 @@
       "url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "id": 1372280,
-      "name": "MELTY BLOOD: TYPE LUMINA",
-      "original_price": 7480,
-      "final_price": 748,
+      "id": 361420,
+      "name": "ASTRONEER",
+      "original_price": 3500,
+      "final_price": 350,
       "discount_percent": 90,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1372280/"
+      "url": "https://store.steampowered.com/app/361420/"
     },
     {
       "id": 1623730,
@@ -56,31 +47,31 @@
       "url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "id": 5279840,
-      "name": "SCRAPSCRAP",
-      "original_price": 1150,
-      "final_price": 920,
-      "discount_percent": 20,
-      "discount_expiration": "2026-12-15T18:00:21.000Z",
-      "url": "https://store.steampowered.com/app/5279840/"
-    },
-    {
-      "id": 1478500,
-      "name": "Big Walk",
-      "original_price": 2300,
-      "final_price": 1725,
-      "discount_percent": 25,
+      "id": 1372280,
+      "name": "MELTY BLOOD: TYPE LUMINA",
+      "original_price": 7480,
+      "final_price": 748,
+      "discount_percent": 90,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1478500/"
+      "url": "https://store.steampowered.com/app/1372280/"
     },
     {
-      "id": 4738100,
-      "name": "10 Million Pixels",
-      "original_price": 1150,
-      "final_price": 862,
-      "discount_percent": 25,
-      "discount_expiration": "2026-12-24T18:00:37.000Z",
-      "url": "https://store.steampowered.com/app/4738100/"
+      "id": 3216520,
+      "name": "Sandcastle  |  サンドキャッスル",
+      "original_price": 1400,
+      "final_price": 980,
+      "discount_percent": 30,
+      "discount_expiration": "2026-12-29T18:00:24.000Z",
+      "url": "https://store.steampowered.com/app/3216520/"
+    },
+    {
+      "id": 251570,
+      "name": "7 Days to Die",
+      "original_price": 4900,
+      "final_price": 2695,
+      "discount_percent": 45,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/251570/"
     },
     {
       "id": 4348910,
@@ -90,6 +81,15 @@
       "discount_percent": 10,
       "discount_expiration": "2026-12-17T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/4348910/"
+    },
+    {
+      "id": 4738100,
+      "name": "10 Million Pixels",
+      "original_price": 1150,
+      "final_price": 862,
+      "discount_percent": 25,
+      "discount_expiration": "2026-12-24T18:00:37.000Z",
+      "url": "https://store.steampowered.com/app/4738100/"
     }
   ]
 }
