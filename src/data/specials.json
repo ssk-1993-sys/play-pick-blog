@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T01:15:55.747Z",
+  "fetched_at": "2026-12-17T00:57:39.726Z",
   "items": [
     {
       "id": 2288340,
@@ -20,22 +20,13 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "id": 1623730,
-      "name": "Palworld / パルワールド",
-      "original_price": 3400,
-      "final_price": 2380,
-      "discount_percent": 30,
-      "discount_expiration": "2026-12-17T17:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1623730/"
-    },
-    {
-      "id": 3240220,
-      "name": "グランド・セフト・オートV エンハンスト",
-      "original_price": 4380,
-      "final_price": 2190,
-      "discount_percent": 50,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3240220/"
+      "id": 4327690,
+      "name": "～幽霊調教～ ムラムラ巨乳地縛霊を快楽浄化！",
+      "original_price": 1900,
+      "final_price": 1710,
+      "discount_percent": 10,
+      "discount_expiration": "2026-12-29T18:00:37.000Z",
+      "url": "https://store.steampowered.com/app/4327690/"
     },
     {
       "id": 3357650,
@@ -47,6 +38,15 @@
       "url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "id": 3240220,
+      "name": "グランド・セフト・オートV エンハンスト",
+      "original_price": 4380,
+      "final_price": 2190,
+      "discount_percent": 50,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
       "id": 1372280,
       "name": "MELTY BLOOD: TYPE LUMINA",
       "original_price": 7480,
@@ -56,13 +56,13 @@
       "url": "https://store.steampowered.com/app/1372280/"
     },
     {
-      "id": 3216520,
-      "name": "Sandcastle  |  サンドキャッスル",
-      "original_price": 1400,
-      "final_price": 980,
-      "discount_percent": 30,
-      "discount_expiration": "2026-12-29T18:00:24.000Z",
-      "url": "https://store.steampowered.com/app/3216520/"
+      "id": 3065800,
+      "name": "Marathon",
+      "original_price": 4480,
+      "final_price": 2240,
+      "discount_percent": 50,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3065800/"
     },
     {
       "id": 251570,
@@ -74,22 +74,22 @@
       "url": "https://store.steampowered.com/app/251570/"
     },
     {
-      "id": 4348910,
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "original_price": 1999,
-      "final_price": 1799,
-      "discount_percent": 10,
-      "discount_expiration": "2026-12-17T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/4348910/"
+      "id": 1623730,
+      "name": "Palworld / パルワールド",
+      "original_price": 3400,
+      "final_price": 2380,
+      "discount_percent": 30,
+      "discount_expiration": "2026-12-17T17:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1623730/"
     },
     {
-      "id": 4738100,
-      "name": "10 Million Pixels",
-      "original_price": 1150,
-      "final_price": 862,
-      "discount_percent": 25,
-      "discount_expiration": "2026-12-24T18:00:37.000Z",
-      "url": "https://store.steampowered.com/app/4738100/"
+      "id": 1282100,
+      "name": "REMNANT II®",
+      "original_price": 5500,
+      "final_price": 550,
+      "discount_percent": 90,
+      "discount_expiration": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1282100/"
     }
   ]
 }
