@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T04:57:19.265Z",
+  "fetched_at": "2026-12-20T04:46:56.938Z",
   "items": [
     {
       "id": 1245620,
@@ -29,15 +29,6 @@
       "url": "https://store.steampowered.com/app/814380/"
     },
     {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
       "id": 2909400,
       "name": "FINAL FANTASY VII REBIRTH",
       "original_price": 6578,
@@ -45,24 +36,6 @@
       "discount_percent": 85,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/2909400/"
-    },
-    {
-      "id": 3717330,
-      "name": "龍が如く 極",
-      "original_price": 120,
-      "final_price": 120,
-      "discount_percent": 0,
-      "discount_expiration": null,
-      "url": "https://store.steampowered.com/app/3717330/"
-    },
-    {
-      "id": 3259780,
-      "name": "ファイナルファンタジー レゾナンス",
-      "original_price": 7678,
-      "final_price": 6910,
-      "discount_percent": 10,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3259780/"
     },
     {
       "id": 1091500,
@@ -74,6 +47,24 @@
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "id": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "original_price": 7678,
+      "final_price": 6910,
+      "discount_percent": 10,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3259780/"
+    },
+    {
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
       "id": 3717340,
       "name": "龍が如く 極２",
       "original_price": 3990,
@@ -83,13 +74,22 @@
       "url": "https://store.steampowered.com/app/3717340/"
     },
     {
-      "id": 1086940,
-      "name": "Baldur's Gate 3",
-      "original_price": 8499,
-      "final_price": 5524,
-      "discount_percent": 35,
+      "id": 3717330,
+      "name": "龍が如く 極",
+      "original_price": 120,
+      "final_price": 120,
+      "discount_percent": 0,
+      "discount_expiration": null,
+      "url": "https://store.steampowered.com/app/3717330/"
+    },
+    {
+      "id": 1462040,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "original_price": 5478,
+      "final_price": 986,
+      "discount_percent": 82,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "url": "https://store.steampowered.com/app/1462040/"
     }
   ]
 }
