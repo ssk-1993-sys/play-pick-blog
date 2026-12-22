@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T05:20:37.216Z",
+  "fetched_at": "2026-12-22T06:34:52.730Z",
   "items": [
     {
       "id": 1245620,
@@ -29,15 +29,6 @@
       "url": "https://store.steampowered.com/app/814380/"
     },
     {
-      "id": 2909400,
-      "name": "FINAL FANTASY VII REBIRTH",
-      "original_price": 6578,
-      "final_price": 986,
-      "discount_percent": 85,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2909400/"
-    },
-    {
       "id": 1091500,
       "name": "サイバーパンク2077",
       "original_price": 8778,
@@ -47,24 +38,6 @@
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "id": 1462040,
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "original_price": 5478,
-      "final_price": 986,
-      "discount_percent": 82,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1462040/"
-    },
-    {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
       "id": 3240220,
       "name": "グランド・セフト・オートV エンハンスト",
       "original_price": 4380,
@@ -81,6 +54,24 @@
       "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "id": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "original_price": 7678,
+      "final_price": 6910,
+      "discount_percent": 10,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3259780/"
+    },
+    {
+      "id": 1623730,
+      "name": "Palworld / パルワールド",
+      "original_price": 3400,
+      "final_price": 2380,
+      "discount_percent": 30,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1623730/"
     },
     {
       "id": 361420,
@@ -90,6 +81,15 @@
       "discount_percent": 90,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/361420/"
+    },
+    {
+      "id": 2909400,
+      "name": "FINAL FANTASY VII REBIRTH",
+      "original_price": 6578,
+      "final_price": 986,
+      "discount_percent": 85,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/2909400/"
     }
   ]
 }
