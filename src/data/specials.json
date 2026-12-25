@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T05:54:33.484Z",
+  "fetched_at": "2026-12-25T05:46:50.637Z",
   "items": [
     {
       "id": 1245620,
@@ -20,15 +20,6 @@
       "url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "id": 814380,
-      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "original_price": 8360,
-      "final_price": 4180,
-      "discount_percent": 50,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/814380/"
-    },
-    {
       "id": 1091500,
       "name": "サイバーパンク2077",
       "original_price": 8778,
@@ -38,13 +29,31 @@
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "id": 2909400,
-      "name": "FINAL FANTASY VII REBIRTH",
-      "original_price": 6578,
-      "final_price": 986,
-      "discount_percent": 85,
+      "id": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "original_price": 8360,
+      "final_price": 4180,
+      "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2909400/"
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    {
+      "id": 1086940,
+      "name": "Baldur's Gate 3",
+      "original_price": 8499,
+      "final_price": 5524,
+      "discount_percent": 35,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "id": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "original_price": 7678,
+      "final_price": 6910,
+      "discount_percent": 10,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3259780/"
     },
     {
       "id": 3357650,
@@ -74,22 +83,13 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": 2483190,
-      "name": "Forza Horizon 6",
-      "original_price": 9800,
-      "final_price": 7350,
-      "discount_percent": 25,
+      "id": 2215430,
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "original_price": 7590,
+      "final_price": 3795,
+      "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2483190/"
-    },
-    {
-      "id": 1462040,
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "original_price": 5478,
-      "final_price": 986,
-      "discount_percent": 82,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1462040/"
+      "url": "https://store.steampowered.com/app/2215430/"
     }
   ]
 }
