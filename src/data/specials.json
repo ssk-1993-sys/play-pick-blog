@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-26T05:41:17.986Z",
+  "fetched_at": "2026-12-27T05:30:48.221Z",
   "items": [
-    {
-      "id": 1245620,
-      "name": "ELDEN RING",
-      "original_price": 9240,
-      "final_price": 6006,
-      "discount_percent": 35,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
     {
       "id": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
@@ -20,49 +11,13 @@
       "url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "id": 1091500,
-      "name": "サイバーパンク2077",
-      "original_price": 8778,
-      "final_price": 2633,
-      "discount_percent": 70,
+      "id": 1245620,
+      "name": "ELDEN RING",
+      "original_price": 9240,
+      "final_price": 6006,
+      "discount_percent": 35,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1091500/"
-    },
-    {
-      "id": 814380,
-      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "original_price": 8360,
-      "final_price": 4180,
-      "discount_percent": 50,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/814380/"
-    },
-    {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
-      "id": 2215430,
-      "name": "Ghost of Tsushima DIRECTOR'S CUT",
-      "original_price": 7590,
-      "final_price": 3795,
-      "discount_percent": 50,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2215430/"
-    },
-    {
-      "id": 3259780,
-      "name": "ファイナルファンタジー レゾナンス",
-      "original_price": 7678,
-      "final_price": 6910,
-      "discount_percent": 10,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3259780/"
+      "url": "https://store.steampowered.com/app/1245620/"
     },
     {
       "id": 1086940,
@@ -74,13 +29,22 @@
       "url": "https://store.steampowered.com/app/1086940/"
     },
     {
-      "id": 2909400,
-      "name": "FINAL FANTASY VII REBIRTH",
-      "original_price": 6578,
-      "final_price": 986,
-      "discount_percent": 85,
+      "id": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "original_price": 8360,
+      "final_price": 4180,
+      "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2909400/"
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    {
+      "id": 1091500,
+      "name": "サイバーパンク2077",
+      "original_price": 8778,
+      "final_price": 2633,
+      "discount_percent": 70,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1091500/"
     },
     {
       "id": 3240220,
@@ -90,6 +54,42 @@
       "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "id": 3240220,
+      "name": "グランド・セフト・オートV エンハンスト",
+      "original_price": 4380,
+      "final_price": 2190,
+      "discount_percent": 50,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "id": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "original_price": 7678,
+      "final_price": 6910,
+      "discount_percent": 10,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3259780/"
+    },
+    {
+      "id": 2909400,
+      "name": "FINAL FANTASY VII REBIRTH",
+      "original_price": 6578,
+      "final_price": 986,
+      "discount_percent": 85,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/2909400/"
     }
   ]
 }
