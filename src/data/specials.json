@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-27T05:30:48.221Z",
+  "fetched_at": "2026-12-28T06:03:17.358Z",
   "items": [
-    {
-      "id": 2288340,
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "original_price": 9790,
-      "final_price": 6853,
-      "discount_percent": 30,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/2288340/"
-    },
     {
       "id": 1245620,
       "name": "ELDEN RING",
@@ -20,13 +11,13 @@
       "url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "id": 1086940,
-      "name": "Baldur's Gate 3",
-      "original_price": 8499,
-      "final_price": 5524,
-      "discount_percent": 35,
+      "id": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "original_price": 9790,
+      "final_price": 6853,
+      "discount_percent": 30,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "url": "https://store.steampowered.com/app/2288340/"
     },
     {
       "id": 814380,
@@ -36,6 +27,24 @@
       "discount_percent": 50,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/814380/"
+    },
+    {
+      "id": 3357650,
+      "name": "PRAGMATA",
+      "original_price": 7990,
+      "final_price": 5273,
+      "discount_percent": 34,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "id": 1086940,
+      "name": "Baldur's Gate 3",
+      "original_price": 8499,
+      "final_price": 5524,
+      "discount_percent": 35,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "id": 1091500,
@@ -56,15 +65,6 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": 3357650,
-      "name": "PRAGMATA",
-      "original_price": 7990,
-      "final_price": 5273,
-      "discount_percent": 34,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
       "id": 3240220,
       "name": "グランド・セフト・オートV エンハンスト",
       "original_price": 4380,
@@ -74,15 +74,6 @@
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "id": 3259780,
-      "name": "ファイナルファンタジー レゾナンス",
-      "original_price": 7678,
-      "final_price": 6910,
-      "discount_percent": 10,
-      "discount_expiration": "2027-01-04T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/3259780/"
-    },
-    {
       "id": 2909400,
       "name": "FINAL FANTASY VII REBIRTH",
       "original_price": 6578,
@@ -90,6 +81,15 @@
       "discount_percent": 85,
       "discount_expiration": "2027-01-04T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/2909400/"
+    },
+    {
+      "id": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "original_price": 7678,
+      "final_price": 6910,
+      "discount_percent": 10,
+      "discount_expiration": "2027-01-04T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/3259780/"
     }
   ]
 }
